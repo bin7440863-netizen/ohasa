@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>오하아사 운세</title>
+</head>
+<body>
+
+<h1 id="title">2026년 3월 24일 화요일 오하아사 운세</h1>
+<p id="result"></p>
+<button id="nextBtn" style="display:none;">넘겨</button>
+
+<script>
+  let sign = prompt("하이 님들아 별자리 알려주셈");
+
+  let ranking = {
+    "천칭자리": 1,
+    "물병자리": 2,
+    "쌍둥이자리": 3,
+    "사수자리": 4,
+    "양자리": 5,
+    "사자자리": 6,
+    "처녀자리": 7,
+    "염소자리": 8,
+    "전갈자리": 9,
+    "물고기자리": 10,
+    "게자리": 11,
+    "황소자리": 12
+  };
+
+  if (ranking[sign]) {
+    document.getElementById("result").textContent =
+      sign + "는 오늘 " + ranking[sign] + "위 ㅎㅎ";
+    
+    document.getElementById("nextBtn").style.display = "inline";
+  } else {
+    document.getElementById("result").textContent =
+      "별자리를 다시 입력해주세요!";
+  }
+
+  document.getElementById("nextBtn").onclick = function() {
+    document.getElementById("title").textContent = "감기조심 과제하기싫당";
+    document.getElementById("result").textContent = "...";
+    this.style.display = "none";
+  };
+</script>
+
+</body>
+</html>
